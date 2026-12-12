@@ -120,4 +120,18 @@ Specialization: Cyber Security
 
 ## 🎵 Beyond Technology
 
-🎤 Music Club Coordinator – Ver
+🎤 Music Club Coordinator – Verismo, NIIT University
+
+Apart from technology, I enjoy singing, playing musical instruments and music production. I have also been involved in organizing university music events, coordinating teams and managing performances.
+
+---
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Yash Kaushik](https://www.linkedin.com/in/yash-kaushik-566971364/)
+- **Portfolio:** [My Portfolio](https://yash-kaushik22.github.io/yash-portfolio/)
+- **GitHub:** [yash-kaushik22](https://github.com/yash-kaushik22)
+
+---
+
+⭐ Thanks for visiting my profile!
