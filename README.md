@@ -1,11 +1,11 @@
 # Hi 👋, I'm Yash Kaushik
 
-### Software Development | Cybersecurity | Digital Forensics
+### Software Development | Cybersecurity | Digital Forensics | DevSecOps
 
 🎓 Final-year B.Tech CSE student specializing in Cyber Security at NIIT University  
 💻 Interested in Software Development, Problem Solving and Secure Applications  
-🔐 Exploring Cybersecurity, Digital Forensics and DevSecOps  
-🐍 Python | HTML | CSS | JavaScript  
+🔐 Exploring Application Security, Digital Forensics and DevSecOps  
+🐍 Python | JavaScript | HTML | CSS  
 ⚙️ Git | GitHub | Docker | Jenkins | Linux  
 💼 Former Cybersecurity Intern at Laneway
 
@@ -15,66 +15,75 @@
 
 I'm a Computer Science and Engineering student specializing in Cyber Security at NIIT University.
 
-I enjoy exploring how software applications are designed, developed and secured. My academic projects and internship experience have helped me understand cybersecurity concepts, application security, digital forensics and collaborative software development.
+I enjoy building practical applications, exploring software engineering concepts and understanding how applications can be designed with security in mind.
 
-I'm particularly interested in building practical applications, solving programming problems and understanding how technology can be used to create secure and reliable software.
+Through academic projects, internship experience and collaborative development, I've explored areas such as application security, digital forensics, encryption, automation and software development.
 
 My areas of interest include:
 
 - 💻 Software Development and Problem Solving
 - 🐍 Python Programming and Automation
-- 🔐 Application Security and Cybersecurity
+- 🔐 Cybersecurity and Application Security
 - 🕵️ Digital Forensics and Malware Analysis
 - ⚙️ DevOps, CI/CD and DevSecOps
+- ☁️ Cloud Technologies
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
-**Programming & Web Technologies**
+**Programming & Web Development**
 
-`Python` `JavaScript` `HTML` `CSS`
+`Python` `JavaScript` `HTML` `CSS` `React`
 
-**Cybersecurity**
+**Backend Development**
 
-`Network Security` `Information Security` `Memory Forensics` `Application Security`
+`Node.js` `Express.js` `REST APIs`
 
-**Development & Tools**
+**Cybersecurity & Cryptography**
 
-`Git` `GitHub` `Docker` `Jenkins` `Linux`
+`Network Security` `Application Security` `Memory Forensics` `AES-256-GCM` `CP-ABE` `JWT`
 
-**Databases & Storage**
+**Databases**
 
-`MySQL` `PostgreSQL` `MongoDB`
+`MongoDB` `MySQL` `PostgreSQL`
 
-*Technologies listed reflect areas of experience, academic exposure and exploration.*
+**DevOps & Tools**
+
+`Git` `GitHub` `Docker` `Jenkins` `GitHub Actions` `Linux`
 
 ---
 
-## 🚀 Projects
-
-### 🔐 Memory Forensics Automation Tool for Malware Detection in RAM
-
-**Python | Flask | Volatility Framework**
-
-An academic project focused on automating parts of memory forensics and helping investigate suspicious activities in computer memory.
-
-- Designed a web-based interface for memory forensic analysis.
-- Worked on the website and user-information components.
-- Explored memory analysis using the Volatility Framework.
-- Worked with forensic information and analysis workflows.
-- Collaborated with the team on project development and integration.
+## 🚀 Featured Projects
 
 ### 🔒 SecureShare – Secure File Sharing System
 
-**Cybersecurity | Encryption | Access Control**
+**React | JavaScript | Node.js | Express.js | MongoDB | CP-ABE | AES-256-GCM | Docker**
 
-An academic project focused on secure file sharing, data protection and controlled access.
+A secure file-sharing application designed around end-to-end encryption and attribute-based access control.
 
-- Exploring end-to-end encryption for file protection.
-- Incorporating Ciphertext-Policy Attribute-Based Encryption (CP-ABE) for access control.
-- Designed around AES-256-GCM for authenticated encryption.
-- Exploring JWT-based authentication and secure file management.
+- Browser-side file encryption using AES-256-GCM.
+- FAME-based Ciphertext-Policy Attribute-Based Encryption (CP-ABE).
+- Policy-based file-sharing permissions using user attributes.
+- ECDH and ECDSA for key exchange and digital signatures.
+- JWT-based sessions and Argon2id-based password security.
+- Signed file manifests and SHA-256 integrity verification.
+- Docker-based deployment and automated CI/CD workflows.
+- Security automation using GitHub Actions, CodeQL and Trivy.
+
+**Objective:** Protect shared files through encryption, verify file integrity and control access based on user attributes.
+
+### 🔐 Memory Forensics Automation Tool for Malware Detection in RAM
+
+**Python | Flask | Volatility Framework | Digital Forensics**
+
+An academic project focused on automating memory analysis and helping investigate suspicious activities in computer memory.
+
+- Worked on the web interface and user-information components.
+- Explored memory dump analysis using the Volatility Framework.
+- Focused on organizing forensic analysis results.
+- Worked with process analysis and memory investigation workflows.
+- Collaborated with the team on project development and integration.
 
 ### 🌱 Soil Management & Prediction Mobile Bot
 
@@ -82,9 +91,9 @@ An academic project focused on secure file sharing, data protection and controll
 
 An academic project focused on monitoring soil conditions and supporting soil management.
 
-- Worked on a system involving humidity, temperature and ultrasonic sensors.
+- Worked with humidity, temperature and ultrasonic sensors.
 - Explored sensor-based monitoring and data collection.
-- Developed a basic HTML-based website for displaying project information.
+- Developed a basic HTML website for project information.
 - Collaborated on the concept of an automated soil-monitoring solution.
 
 ---
@@ -94,8 +103,8 @@ An academic project focused on monitoring soil conditions and supporting soil ma
 ### Cybersecurity Intern — Laneway Cyber Security
 **June 2026 – August 2026**
 
-- Worked on cybersecurity-related research and documentation.
-- Explored application security practices and user-account security.
+- Worked on cybersecurity research and technical documentation.
+- Explored application security and user-account security.
 - Prepared security recommendations relating to authentication, session management and HTTP security headers.
 - Used ClickUp to manage tasks and collaborate on assigned work.
 
@@ -122,7 +131,7 @@ Specialization: Cyber Security
 
 🎤 Music Club Coordinator – Verismo, NIIT University
 
-Apart from technology, I enjoy singing, playing musical instruments and music production. I have also been involved in organizing university music events, coordinating teams and managing performances.
+Apart from technology, I enjoy singing, playing musical instruments and music production. I've also been involved in organizing university music events, coordinating teams and managing performances.
 
 ---
 
